@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://neuronplay.213-165-38-11.sslip.io/sitemap.xml
