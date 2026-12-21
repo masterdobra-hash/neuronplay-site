@@ -23,6 +23,8 @@ p{margin:0 0 1em;max-width:72ch}
 .small{font-size:14px}
 .bi{display:block}
 .bi>span[lang]{display:block}
+.bi.inline{display:inline}
+.bi.inline>span[lang]{display:inline}
 html[lang="en"] .bi>span[lang="ru"]{display:none}
 html[lang="ru"] .bi>span[lang="en"]{display:none}
 a.skip{position:absolute;left:-9999px}
