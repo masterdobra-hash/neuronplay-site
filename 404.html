@@ -6,6 +6,7 @@
 <title data-en="Page not found — NEURON PLAY LLC" data-ru="Страница не найдена — NEURON PLAY LLC">Page not found — NEURON PLAY LLC</title>
 <meta name="description" content="Page not found." data-en="Page not found." data-ru="Страница не найдена.">
 <link rel="canonical" href="https://neuron-play.com/404.html">
+<meta name="theme-color" content="#06070a">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="NEURON PLAY LLC">
 <meta property="og:title" content="Page not found — NEURON PLAY LLC">
@@ -14,13 +15,15 @@
 <meta property="og:image" content="https://neuron-play.com/assets/img/og-home.jpg">
 <meta property="og:image:alt" content="Page not found — NEURON PLAY LLC">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0a0d0f">
+<meta name="view-transition" content="same-origin">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/css/site.css">
-<script>(function(){try{var q=new URLSearchParams(location.search).get('lang');var s=q||localStorage.getItem('np_lang');if(s==='ru'){document.documentElement.lang='ru';}}catch(e){}})();</script>
+<link rel="preload" href="assets/css/site.css?v=20261221a" as="style">
+<link rel="stylesheet" href="assets/css/site.css?v=20261221a">
+<script>document.documentElement.classList.add('js');(function(){try{var q=new URLSearchParams(location.search).get('lang');var s=q||localStorage.getItem('np_lang');if(s==='ru'){document.documentElement.lang='ru';}}catch(e){}})();</script>
 <meta name="robots" content="noindex">
 </head>
 <body>
+<div class="progress" aria-hidden="true"></div>
 <a class="skip" href="#main"><span class="bi"><span lang="en">Skip to content</span><span lang="ru">К содержанию</span></span></a>
 <header class="site-head">
   <div class="wrap head-in">
@@ -28,7 +31,7 @@
       <span class="brand-mark" aria-hidden="true">NP</span>
       <span class="brand-name">NEURON PLAY</span>
     </a>
-    <nav class="nav" aria-label="Main"><a href="index.html#games"><span class="bi"><span lang="en">Games</span><span lang="ru">Игры</span></span></a><a href="support.html"><span class="bi"><span lang="en">Support</span><span lang="ru">Поддержка</span></span></a><a href="press.html"><span class="bi"><span lang="en">Press</span><span lang="ru">Пресс</span></span></a><a href="privacy.html"><span class="bi"><span lang="en">Privacy</span><span lang="ru">Приватность</span></span></a></nav>
+    <nav class="nav" aria-label="Main"><a href="index.html#games"><span class="bi"><span lang="en">Games</span><span lang="ru">Игры</span></span></a><a href="index.html#studio"><span class="bi"><span lang="en">Studio</span><span lang="ru">Студия</span></span></a><a href="support.html"><span class="bi"><span lang="en">Support</span><span lang="ru">Поддержка</span></span></a><a href="press.html"><span class="bi"><span lang="en">Press</span><span lang="ru">Пресс</span></span></a></nav>
     <div class="langsw" role="group" aria-label="Language / Язык">
       <button type="button" data-set-lang="en" class="on" aria-pressed="true">EN</button>
       <button type="button" data-set-lang="ru" aria-pressed="false">RU</button>
@@ -37,27 +40,33 @@
 </header>
 
 <main id="main">
-  <div class="wrap">
-    <h1><span class="bi"><span lang="en">Page not found</span><span lang="ru">Страница не найдена</span></span></h1>
-    <p class="lead"><span class="bi"><span lang="en">The page you asked for does not exist. The games and studio pages are one click away.</span><span lang="ru">Такой страницы нет. Игры и страница студии — в одном клике.</span></span></p>
-    <div class="cta">
+  <header class="page-head">
+    <div class="wrap narrow">
+      <p class="eyebrow">404</p>
+      <h1><span class="bi"><span lang="en">Lost in the dark.</span><span lang="ru">Потерялись в темноте.</span></span></h1>
+      <p class="lead"><span class="bi"><span lang="en">That page does not exist. The worlds and the studio are one click away.</span><span lang="ru">Такой страницы нет. Миры и студия — в одном клике.</span></span></p>
+    </div>
+  </header>
+  <div class="wrap narrow">
+    <div class="cta-row">
       <a class="btn" href="/"><span class="bi"><span lang="en">Home</span><span lang="ru">На главную</span></span></a>
       <a class="btn ghost" href="/support.html"><span class="bi"><span lang="en">Support</span><span lang="ru">Поддержка</span></span></a>
     </div>
   </div>
 </main>
 <footer class="site-foot">
-  <div class="wrap foot-in">
-    <div>
-      <p class="foot-name">NEURON PLAY LLC</p>
-      <address class="muted small">612 Lawler Pl<br>Philadelphia, PA 19116<br>USA</address>
-    </div>
-    <nav aria-label="Footer"><a href="index.html"><span class="bi"><span lang="en">Home</span><span lang="ru">Главная</span></span></a><a href="index.html#games"><span class="bi"><span lang="en">Games</span><span lang="ru">Игры</span></span></a><a href="support.html"><span class="bi"><span lang="en">Support</span><span lang="ru">Поддержка</span></span></a><a href="privacy.html"><span class="bi"><span lang="en">Privacy Policy</span><span lang="ru">Политика конфиденциальности</span></span></a><a href="terms.html"><span class="bi"><span lang="en">Terms of Use</span><span lang="ru">Условия использования</span></span></a><a href="press.html"><span class="bi"><span lang="en">Press kit</span><span lang="ru">Пресс-кит</span></span></a></nav>
-  </div>
   <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <p class="foot-word"><span>NEURON</span><span>PLAY</span></p>
+        <p class="foot-addr">NEURON PLAY LLC<br>612 Lawler Pl, Philadelphia, PA 19116, USA<br>
+          <a class="ulink" href="mailto:Neuron.play.lab@gmail.com">Neuron.play.lab@gmail.com</a></p>
+      </div>
+      <nav class="foot-links" aria-label="Footer"><a href="index.html"><span class="bi"><span lang="en">Home</span><span lang="ru">Главная</span></span></a><a href="index.html#games"><span class="bi"><span lang="en">Games</span><span lang="ru">Игры</span></span></a><a href="index.html#studio"><span class="bi"><span lang="en">Studio</span><span lang="ru">Студия</span></span></a><a href="support.html"><span class="bi"><span lang="en">Support</span><span lang="ru">Поддержка</span></span></a><a href="privacy.html"><span class="bi"><span lang="en">Privacy Policy</span><span lang="ru">Политика конфиденциальности</span></span></a><a href="terms.html"><span class="bi"><span lang="en">Terms of Use</span><span lang="ru">Условия использования</span></span></a><a href="press.html"><span class="bi"><span lang="en">Press kit</span><span lang="ru">Пресс-кит</span></span></a></nav>
+    </div>
     <p class="foot-legal">© 2026 NEURON PLAY LLC. <span class="bi"><span lang="en">Apple, App Store and related marks are trademarks of Apple Inc. All game titles shown are in development; features and platforms may change before release.</span><span lang="ru">Apple, App Store и связанные обозначения — товарные знаки Apple Inc. Все показанные игры находятся в разработке; функции и платформы могут измениться до релиза.</span></span></p>
   </div>
 </footer>
-<script src="assets/js/site.js" defer></script>
+<script src="assets/js/site.js?v=20261221a" defer></script>
 </body>
 </html>

@@ -6,6 +6,7 @@
 <title data-en="Press kit — NEURON PLAY LLC" data-ru="Пресс-кит — NEURON PLAY LLC">Press kit — NEURON PLAY LLC</title>
 <meta name="description" content="Press kit for NEURON PLAY LLC: studio facts, key art, screenshots of four games in development and a one-pager PDF." data-en="Press kit for NEURON PLAY LLC: studio facts, key art, screenshots of four games in development and a one-pager PDF." data-ru="Пресс-кит NEURON PLAY LLC: факты о студии, обложки, кадры четырёх игр в разработке и one-pager в PDF.">
 <link rel="canonical" href="https://neuron-play.com/press.html">
+<meta name="theme-color" content="#06070a">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="NEURON PLAY LLC">
 <meta property="og:title" content="Press kit — NEURON PLAY LLC">
@@ -14,13 +15,15 @@
 <meta property="og:image" content="https://neuron-play.com/assets/img/og-home.jpg">
 <meta property="og:image:alt" content="Press kit — NEURON PLAY LLC">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0a0d0f">
+<meta name="view-transition" content="same-origin">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/css/site.css">
-<script>(function(){try{var q=new URLSearchParams(location.search).get('lang');var s=q||localStorage.getItem('np_lang');if(s==='ru'){document.documentElement.lang='ru';}}catch(e){}})();</script>
+<link rel="preload" href="assets/css/site.css?v=20261221a" as="style">
+<link rel="stylesheet" href="assets/css/site.css?v=20261221a">
+<script>document.documentElement.classList.add('js');(function(){try{var q=new URLSearchParams(location.search).get('lang');var s=q||localStorage.getItem('np_lang');if(s==='ru'){document.documentElement.lang='ru';}}catch(e){}})();</script>
 
 </head>
 <body>
+<div class="progress" aria-hidden="true"></div>
 <a class="skip" href="#main"><span class="bi"><span lang="en">Skip to content</span><span lang="ru">К содержанию</span></span></a>
 <header class="site-head">
   <div class="wrap head-in">
@@ -28,7 +31,7 @@
       <span class="brand-mark" aria-hidden="true">NP</span>
       <span class="brand-name">NEURON PLAY</span>
     </a>
-    <nav class="nav" aria-label="Main"><a href="index.html#games"><span class="bi"><span lang="en">Games</span><span lang="ru">Игры</span></span></a><a href="support.html"><span class="bi"><span lang="en">Support</span><span lang="ru">Поддержка</span></span></a><a href="press.html" aria-current="page"><span class="bi"><span lang="en">Press</span><span lang="ru">Пресс</span></span></a><a href="privacy.html"><span class="bi"><span lang="en">Privacy</span><span lang="ru">Приватность</span></span></a></nav>
+    <nav class="nav" aria-label="Main"><a href="index.html#games"><span class="bi"><span lang="en">Games</span><span lang="ru">Игры</span></span></a><a href="index.html#studio"><span class="bi"><span lang="en">Studio</span><span lang="ru">Студия</span></span></a><a href="support.html"><span class="bi"><span lang="en">Support</span><span lang="ru">Поддержка</span></span></a><a href="press.html" aria-current="page"><span class="bi"><span lang="en">Press</span><span lang="ru">Пресс</span></span></a></nav>
     <div class="langsw" role="group" aria-label="Language / Язык">
       <button type="button" data-set-lang="en" class="on" aria-pressed="true">EN</button>
       <button type="button" data-set-lang="ru" aria-pressed="false">RU</button>
@@ -37,11 +40,16 @@
 </header>
 
 <main id="main">
-  <div class="wrap">
-    <h1><span class="bi"><span lang="en">Press kit</span><span lang="ru">Пресс-кит</span></span></h1>
-    <p class="lead"><span class="bi"><span lang="en">Everything needed to write about NEURON PLAY LLC and the games we have in development.</span><span lang="ru">Всё, что нужно, чтобы написать о NEURON PLAY LLC и играх в разработке.</span></span></p>
+  <header class="page-head">
+    <div class="wrap">
+      <p class="eyebrow"><span class="bi"><span lang="en">Press</span><span lang="ru">Пресс</span></span></p>
+      <h1><span class="bi"><span lang="en">Press kit</span><span lang="ru">Пресс-кит</span></span></h1>
+      <p class="lead"><span class="bi"><span lang="en">Everything needed to write about NEURON PLAY LLC and the games we have in development.</span><span lang="ru">Всё, что нужно, чтобы написать о NEURON PLAY LLC и играх в разработке.</span></span></p>
+    </div>
+  </header>
+  <div class="wrap legal-page">
 
-    <div class="cta">
+    <div class="cta-row">
       <a class="btn" href="assets/media/neuronplay-press-kit.zip" download><span class="bi"><span lang="en">Download press kit (ZIP)</span><span lang="ru">Скачать пресс-кит (ZIP)</span></span></a>
       <a class="btn ghost" href="assets/media/neuronplay-onepager.pdf" download><span class="bi"><span lang="en">Studio one-pager (PDF)</span><span lang="ru">One-pager студии (PDF)</span></span></a>
     </div>
@@ -76,33 +84,34 @@
         <figcaption>Desk Reef — <span class="bi"><span lang="en">The aquarium on the desktop</span><span lang="ru">Аквариум на рабочем столе</span></span></figcaption></figure>
         <figure class="gal-item"><a href="assets/img/desk-reef-2-reef-feeding.webp" aria-label="Feeding on the reef"><img src="assets/img/desk-reef-2-reef-feeding.webp" alt="The feeder scattering flakes over the fish of the coral reef" data-alt-en="The feeder scattering flakes over the fish of the coral reef" data-alt-ru="Кормушка рассыпает хлопья над рыбками кораллового рифа" class="" loading="lazy" decoding="async"></a>
         <figcaption>Desk Reef — <span class="bi"><span lang="en">Feeding on the reef</span><span lang="ru">Кормление на рифе</span></span></figcaption></figure>
-        <figure class="gal-item"><a href="assets/img/false-entry-1-patrol.webp" aria-label="Chapter 1 · the patrol"><img src="assets/img/false-entry-1-patrol.webp" alt="Alex near a guard at the foot of the stairs on the Helios technical floor" data-alt-en="Alex near a guard at the foot of the stairs on the Helios technical floor" data-alt-ru="Алекс у лестницы рядом с охранником на техническом этаже «Гелиоса»" class="" loading="lazy" decoding="async"></a>
-        <figcaption>False Entry — <span class="bi"><span lang="en">Chapter 1 · the patrol</span><span lang="ru">Глава 1 · патруль</span></span></figcaption></figure>
-        <figure class="gal-item"><a href="assets/img/false-entry-2-camera.webp" aria-label="The camera by the Argus racks"><img src="assets/img/false-entry-2-camera.webp" alt="The surveillance area beside the Argus server racks" data-alt-en="The surveillance area beside the Argus server racks" data-alt-ru="Зона видеонаблюдения возле серверных стоек «Аргуса»" class="" loading="lazy" decoding="async"></a>
-        <figcaption>False Entry — <span class="bi"><span lang="en">The camera by the Argus racks</span><span lang="ru">Камера у стоек «Аргуса»</span></span></figcaption></figure>
-        <figure class="gal-item"><a href="assets/img/gods-1-temple.webp" aria-label="Temple in the mountains"><img src="assets/img/gods-1-temple.webp" alt="A temple in the mountains" data-alt-en="A temple in the mountains" data-alt-ru="Храм в горах" class="" loading="lazy" decoding="async"></a>
-        <figcaption>Gods Beyond the Seal — <span class="bi"><span lang="en">Temple in the mountains</span><span lang="ru">Храм в горах</span></span></figcaption></figure>
-        <figure class="gal-item"><a href="assets/img/gods-2-rift.webp" aria-label="The rift opens"><img src="assets/img/gods-2-rift.webp" alt="The rift opens" data-alt-en="The rift opens" data-alt-ru="Рождение трещины" class="" loading="lazy" decoding="async"></a>
-        <figcaption>Gods Beyond the Seal — <span class="bi"><span lang="en">The rift opens</span><span lang="ru">Рождение трещины</span></span></figcaption></figure>
-        <figure class="gal-item"><a href="assets/img/parallax-1-flight.webp" aria-label="Approach"><img src="assets/img/parallax-1-flight.webp" alt="The view from the pilot seat: the Meridian above a blue planet" data-alt-en="The view from the pilot seat: the Meridian above a blue planet" data-alt-ru="Вид из кресла пилота на «Меридиан» над голубой планетой" class="" loading="lazy" decoding="async"></a>
+        <figure class="gal-item"><a href="assets/img/false-entry-1-patrol.webp" aria-label="The patrol"><img src="assets/img/false-entry-1-patrol.webp" alt="Alex near a guard at the foot of the stairs on the Helios technical floor" data-alt-en="Alex near a guard at the foot of the stairs on the Helios technical floor" data-alt-ru="Алекс рядом с охранником у подножия лестницы на техническом этаже «Гелиоса»" class="" loading="lazy" decoding="async"></a>
+        <figcaption>False Entry — <span class="bi"><span lang="en">The patrol</span><span lang="ru">Патруль</span></span></figcaption></figure>
+        <figure class="gal-item"><a href="assets/img/false-entry-2-camera.webp" aria-label="The camera"><img src="assets/img/false-entry-2-camera.webp" alt="The surveillance area beside the Argus server racks" data-alt-en="The surveillance area beside the Argus server racks" data-alt-ru="Зона наблюдения рядом со стойками сервера «Аргус»" class="" loading="lazy" decoding="async"></a>
+        <figcaption>False Entry — <span class="bi"><span lang="en">The camera</span><span lang="ru">Камера</span></span></figcaption></figure>
+        <figure class="gal-item"><a href="assets/img/gods-4-road.webp" aria-label="The road"><img src="assets/img/gods-4-road.webp" alt="The road to the sanctuary, a traveller with a staff below the temple" data-alt-en="The road to the sanctuary, a traveller with a staff below the temple" data-alt-ru="Дорога к святилищу: путник с посохом под храмом" class="" loading="lazy" decoding="async"></a>
+        <figcaption>Gods Beyond the Seal — <span class="bi"><span lang="en">The road</span><span lang="ru">Дорога</span></span></figcaption></figure>
+        <figure class="gal-item"><a href="assets/img/gods-1-temple.webp" aria-label="The sanctuary"><img src="assets/img/gods-1-temple.webp" alt="The sanctuary above the mountains at night" data-alt-en="The sanctuary above the mountains at night" data-alt-ru="Святилище над горами ночью" class="" loading="lazy" decoding="async"></a>
+        <figcaption>Gods Beyond the Seal — <span class="bi"><span lang="en">The sanctuary</span><span lang="ru">Святилище</span></span></figcaption></figure>
+        <figure class="gal-item"><a href="assets/img/parallax-1-flight.webp" aria-label="Approach"><img src="assets/img/parallax-1-flight.webp" alt="The Meridian seen from the pilot's seat above a blue planet" data-alt-en="The Meridian seen from the pilot's seat above a blue planet" data-alt-ru="«Меридиан» из кресла пилота над голубой планетой" class="" loading="lazy" decoding="async"></a>
         <figcaption>Parallax · Case 07 — <span class="bi"><span lang="en">Approach</span><span lang="ru">Сближение</span></span></figcaption></figure>
-        <figure class="gal-item"><a href="assets/img/parallax-2-scan.webp" aria-label="Scanning the hull"><img src="assets/img/parallax-2-scan.webp" alt="Scanning the hull from the ship's console" data-alt-en="Scanning the hull from the ship's console" data-alt-ru="Сканирование корпуса корабля с бортового пульта" class="" loading="lazy" decoding="async"></a>
+        <figure class="gal-item"><a href="assets/img/parallax-2-scan.webp" aria-label="Scanning the hull"><img src="assets/img/parallax-2-scan.webp" alt="Scanning the hull from the ship console" data-alt-en="Scanning the hull from the ship console" data-alt-ru="Сканирование корпуса с бортового пульта" class="" loading="lazy" decoding="async"></a>
         <figcaption>Parallax · Case 07 — <span class="bi"><span lang="en">Scanning the hull</span><span lang="ru">Сканирование обшивки</span></span></figcaption></figure>
     </div>
   </div>
 </main>
 <footer class="site-foot">
-  <div class="wrap foot-in">
-    <div>
-      <p class="foot-name">NEURON PLAY LLC</p>
-      <address class="muted small">612 Lawler Pl<br>Philadelphia, PA 19116<br>USA</address>
-    </div>
-    <nav aria-label="Footer"><a href="index.html"><span class="bi"><span lang="en">Home</span><span lang="ru">Главная</span></span></a><a href="index.html#games"><span class="bi"><span lang="en">Games</span><span lang="ru">Игры</span></span></a><a href="support.html"><span class="bi"><span lang="en">Support</span><span lang="ru">Поддержка</span></span></a><a href="privacy.html"><span class="bi"><span lang="en">Privacy Policy</span><span lang="ru">Политика конфиденциальности</span></span></a><a href="terms.html"><span class="bi"><span lang="en">Terms of Use</span><span lang="ru">Условия использования</span></span></a><a href="press.html"><span class="bi"><span lang="en">Press kit</span><span lang="ru">Пресс-кит</span></span></a></nav>
-  </div>
   <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <p class="foot-word"><span>NEURON</span><span>PLAY</span></p>
+        <p class="foot-addr">NEURON PLAY LLC<br>612 Lawler Pl, Philadelphia, PA 19116, USA<br>
+          <a class="ulink" href="mailto:Neuron.play.lab@gmail.com">Neuron.play.lab@gmail.com</a></p>
+      </div>
+      <nav class="foot-links" aria-label="Footer"><a href="index.html"><span class="bi"><span lang="en">Home</span><span lang="ru">Главная</span></span></a><a href="index.html#games"><span class="bi"><span lang="en">Games</span><span lang="ru">Игры</span></span></a><a href="index.html#studio"><span class="bi"><span lang="en">Studio</span><span lang="ru">Студия</span></span></a><a href="support.html"><span class="bi"><span lang="en">Support</span><span lang="ru">Поддержка</span></span></a><a href="privacy.html"><span class="bi"><span lang="en">Privacy Policy</span><span lang="ru">Политика конфиденциальности</span></span></a><a href="terms.html"><span class="bi"><span lang="en">Terms of Use</span><span lang="ru">Условия использования</span></span></a><a href="press.html"><span class="bi"><span lang="en">Press kit</span><span lang="ru">Пресс-кит</span></span></a></nav>
+    </div>
     <p class="foot-legal">© 2026 NEURON PLAY LLC. <span class="bi"><span lang="en">Apple, App Store and related marks are trademarks of Apple Inc. All game titles shown are in development; features and platforms may change before release.</span><span lang="ru">Apple, App Store и связанные обозначения — товарные знаки Apple Inc. Все показанные игры находятся в разработке; функции и платформы могут измениться до релиза.</span></span></p>
   </div>
 </footer>
-<script src="assets/js/site.js" defer></script>
+<script src="assets/js/site.js?v=20261221a" defer></script>
 </body>
 </html>

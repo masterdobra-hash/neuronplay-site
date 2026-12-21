@@ -6,6 +6,7 @@
 <title data-en="Support — NEURON PLAY LLC" data-ru="Поддержка — NEURON PLAY LLC">Support — NEURON PLAY LLC</title>
 <meta name="description" content="Contact NEURON PLAY LLC about our games: bugs, saved progress, refunds (handled by Apple), languages. Support email and FAQ." data-en="Contact NEURON PLAY LLC about our games: bugs, saved progress, refunds (handled by Apple), languages. Support email and FAQ." data-ru="Связаться с NEURON PLAY LLC по нашим играм: ошибки, сохранения, возвраты (через Apple), языки. Почта поддержки и FAQ.">
 <link rel="canonical" href="https://neuron-play.com/support.html">
+<meta name="theme-color" content="#06070a">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="NEURON PLAY LLC">
 <meta property="og:title" content="Support — NEURON PLAY LLC">
@@ -14,13 +15,15 @@
 <meta property="og:image" content="https://neuron-play.com/assets/img/og-support.jpg">
 <meta property="og:image:alt" content="Support — NEURON PLAY LLC">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0a0d0f">
+<meta name="view-transition" content="same-origin">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/css/site.css">
-<script>(function(){try{var q=new URLSearchParams(location.search).get('lang');var s=q||localStorage.getItem('np_lang');if(s==='ru'){document.documentElement.lang='ru';}}catch(e){}})();</script>
+<link rel="preload" href="assets/css/site.css?v=20261221a" as="style">
+<link rel="stylesheet" href="assets/css/site.css?v=20261221a">
+<script>document.documentElement.classList.add('js');(function(){try{var q=new URLSearchParams(location.search).get('lang');var s=q||localStorage.getItem('np_lang');if(s==='ru'){document.documentElement.lang='ru';}}catch(e){}})();</script>
 
 </head>
 <body>
+<div class="progress" aria-hidden="true"></div>
 <a class="skip" href="#main"><span class="bi"><span lang="en">Skip to content</span><span lang="ru">К содержанию</span></span></a>
 <header class="site-head">
   <div class="wrap head-in">
@@ -28,7 +31,7 @@
       <span class="brand-mark" aria-hidden="true">NP</span>
       <span class="brand-name">NEURON PLAY</span>
     </a>
-    <nav class="nav" aria-label="Main"><a href="index.html#games"><span class="bi"><span lang="en">Games</span><span lang="ru">Игры</span></span></a><a href="support.html" aria-current="page"><span class="bi"><span lang="en">Support</span><span lang="ru">Поддержка</span></span></a><a href="press.html"><span class="bi"><span lang="en">Press</span><span lang="ru">Пресс</span></span></a><a href="privacy.html"><span class="bi"><span lang="en">Privacy</span><span lang="ru">Приватность</span></span></a></nav>
+    <nav class="nav" aria-label="Main"><a href="index.html#games"><span class="bi"><span lang="en">Games</span><span lang="ru">Игры</span></span></a><a href="index.html#studio"><span class="bi"><span lang="en">Studio</span><span lang="ru">Студия</span></span></a><a href="support.html" aria-current="page"><span class="bi"><span lang="en">Support</span><span lang="ru">Поддержка</span></span></a><a href="press.html"><span class="bi"><span lang="en">Press</span><span lang="ru">Пресс</span></span></a></nav>
     <div class="langsw" role="group" aria-label="Language / Язык">
       <button type="button" data-set-lang="en" class="on" aria-pressed="true">EN</button>
       <button type="button" data-set-lang="ru" aria-pressed="false">RU</button>
@@ -37,10 +40,14 @@
 </header>
 
 <main id="main">
-  <div class="wrap">
-    <h1><span class="bi"><span lang="en">Support</span><span lang="ru">Поддержка</span></span></h1>
-    <p class="lead"><span class="bi"><span lang="en">Something is not working, or you have a question about one of our games? Write to us — that is the fastest way to reach the people who make them.</span><span lang="ru">Что-то не работает или есть вопрос по нашим играм? Напишите нам — это самый быстрый способ добраться до тех, кто эти игры делает.</span></span></p>
-
+  <header class="page-head">
+    <div class="wrap narrow">
+      <p class="eyebrow"><span class="bi"><span lang="en">Help and contact</span><span lang="ru">Помощь и связь</span></span></p>
+      <h1><span class="bi"><span lang="en">Support</span><span lang="ru">Поддержка</span></span></h1>
+      <p class="lead"><span class="bi"><span lang="en">Something is not working, or you have a question about one of our games? Write to us — that is the fastest way to reach the people who make them.</span><span lang="ru">Что-то не работает или есть вопрос по нашим играм? Напишите нам — это самый быстрый способ добраться до тех, кто эти игры делает.</span></span></p>
+    </div>
+  </header>
+  <div class="wrap narrow legal-page">
     <h2><span class="bi"><span lang="en">Contact us</span><span lang="ru">Написать нам</span></span></h2>
     <p class="contact-line"><span class="bi inline"><span lang="en">Email:</span><span lang="ru">Почта:</span></span> <a href="mailto:Neuron.play.lab@gmail.com">Neuron.play.lab@gmail.com</a></p>
     <p class="muted"><span class="bi"><span lang="en">We answer in English and Russian. Please include the game name and version — it saves a round trip.</span><span lang="ru">Отвечаем на русском и английском. Укажите название игры и версию — это сэкономит один круг переписки.</span></span></p>
@@ -75,24 +82,25 @@
     <h2><span class="bi"><span lang="en">Before you buy</span><span lang="ru">Перед покупкой</span></span></h2>
     <p><span class="bi"><span lang="en">Every game on this site is still in development. What is on sale in the App Store, and what each app includes, is described on its App Store page — that page is the reference for price, size and supported devices.</span><span lang="ru">Все игры на этом сайте ещё в разработке. Что продаётся в App Store и что входит в каждое приложение, описано на его странице в App Store — она и есть источник данных о цене, размере и поддерживаемых устройствах.</span></span></p>
 
-    <div class="cta">
+    <div class="cta-row" style="margin-top:34px">
       <a class="btn ghost" href="privacy.html"><span class="bi"><span lang="en">Privacy Policy</span><span lang="ru">Политика конфиденциальности</span></span></a>
       <a class="btn ghost" href="terms.html"><span class="bi"><span lang="en">Terms of Use</span><span lang="ru">Условия использования</span></span></a>
     </div>
   </div>
 </main>
 <footer class="site-foot">
-  <div class="wrap foot-in">
-    <div>
-      <p class="foot-name">NEURON PLAY LLC</p>
-      <address class="muted small">612 Lawler Pl<br>Philadelphia, PA 19116<br>USA</address>
-    </div>
-    <nav aria-label="Footer"><a href="index.html"><span class="bi"><span lang="en">Home</span><span lang="ru">Главная</span></span></a><a href="index.html#games"><span class="bi"><span lang="en">Games</span><span lang="ru">Игры</span></span></a><a href="support.html"><span class="bi"><span lang="en">Support</span><span lang="ru">Поддержка</span></span></a><a href="privacy.html"><span class="bi"><span lang="en">Privacy Policy</span><span lang="ru">Политика конфиденциальности</span></span></a><a href="terms.html"><span class="bi"><span lang="en">Terms of Use</span><span lang="ru">Условия использования</span></span></a><a href="press.html"><span class="bi"><span lang="en">Press kit</span><span lang="ru">Пресс-кит</span></span></a></nav>
-  </div>
   <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <p class="foot-word"><span>NEURON</span><span>PLAY</span></p>
+        <p class="foot-addr">NEURON PLAY LLC<br>612 Lawler Pl, Philadelphia, PA 19116, USA<br>
+          <a class="ulink" href="mailto:Neuron.play.lab@gmail.com">Neuron.play.lab@gmail.com</a></p>
+      </div>
+      <nav class="foot-links" aria-label="Footer"><a href="index.html"><span class="bi"><span lang="en">Home</span><span lang="ru">Главная</span></span></a><a href="index.html#games"><span class="bi"><span lang="en">Games</span><span lang="ru">Игры</span></span></a><a href="index.html#studio"><span class="bi"><span lang="en">Studio</span><span lang="ru">Студия</span></span></a><a href="support.html"><span class="bi"><span lang="en">Support</span><span lang="ru">Поддержка</span></span></a><a href="privacy.html"><span class="bi"><span lang="en">Privacy Policy</span><span lang="ru">Политика конфиденциальности</span></span></a><a href="terms.html"><span class="bi"><span lang="en">Terms of Use</span><span lang="ru">Условия использования</span></span></a><a href="press.html"><span class="bi"><span lang="en">Press kit</span><span lang="ru">Пресс-кит</span></span></a></nav>
+    </div>
     <p class="foot-legal">© 2026 NEURON PLAY LLC. <span class="bi"><span lang="en">Apple, App Store and related marks are trademarks of Apple Inc. All game titles shown are in development; features and platforms may change before release.</span><span lang="ru">Apple, App Store и связанные обозначения — товарные знаки Apple Inc. Все показанные игры находятся в разработке; функции и платформы могут измениться до релиза.</span></span></p>
   </div>
 </footer>
-<script src="assets/js/site.js" defer></script>
+<script src="assets/js/site.js?v=20261221a" defer></script>
 </body>
 </html>

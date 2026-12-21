@@ -6,6 +6,7 @@
 <title data-en="Terms of Use — NEURON PLAY LLC" data-ru="Условия использования — NEURON PLAY LLC">Terms of Use — NEURON PLAY LLC</title>
 <meta name="description" content="Terms of Use for the NEURON PLAY LLC website and games, including Apple's standard EULA for App Store apps." data-en="Terms of Use for the NEURON PLAY LLC website and games, including Apple's standard EULA for App Store apps." data-ru="Условия использования сайта и игр NEURON PLAY LLC, включая стандартную EULA Apple для приложений из App Store.">
 <link rel="canonical" href="https://neuron-play.com/terms.html">
+<meta name="theme-color" content="#06070a">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="NEURON PLAY LLC">
 <meta property="og:title" content="Terms of Use — NEURON PLAY LLC">
@@ -14,13 +15,15 @@
 <meta property="og:image" content="https://neuron-play.com/assets/img/og-home.jpg">
 <meta property="og:image:alt" content="Terms of Use — NEURON PLAY LLC">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0a0d0f">
+<meta name="view-transition" content="same-origin">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/css/site.css">
-<script>(function(){try{var q=new URLSearchParams(location.search).get('lang');var s=q||localStorage.getItem('np_lang');if(s==='ru'){document.documentElement.lang='ru';}}catch(e){}})();</script>
+<link rel="preload" href="assets/css/site.css?v=20261221a" as="style">
+<link rel="stylesheet" href="assets/css/site.css?v=20261221a">
+<script>document.documentElement.classList.add('js');(function(){try{var q=new URLSearchParams(location.search).get('lang');var s=q||localStorage.getItem('np_lang');if(s==='ru'){document.documentElement.lang='ru';}}catch(e){}})();</script>
 
 </head>
 <body>
+<div class="progress" aria-hidden="true"></div>
 <a class="skip" href="#main"><span class="bi"><span lang="en">Skip to content</span><span lang="ru">К содержанию</span></span></a>
 <header class="site-head">
   <div class="wrap head-in">
@@ -28,7 +31,7 @@
       <span class="brand-mark" aria-hidden="true">NP</span>
       <span class="brand-name">NEURON PLAY</span>
     </a>
-    <nav class="nav" aria-label="Main"><a href="index.html#games"><span class="bi"><span lang="en">Games</span><span lang="ru">Игры</span></span></a><a href="support.html"><span class="bi"><span lang="en">Support</span><span lang="ru">Поддержка</span></span></a><a href="press.html"><span class="bi"><span lang="en">Press</span><span lang="ru">Пресс</span></span></a><a href="privacy.html"><span class="bi"><span lang="en">Privacy</span><span lang="ru">Приватность</span></span></a></nav>
+    <nav class="nav" aria-label="Main"><a href="index.html#games"><span class="bi"><span lang="en">Games</span><span lang="ru">Игры</span></span></a><a href="index.html#studio"><span class="bi"><span lang="en">Studio</span><span lang="ru">Студия</span></span></a><a href="support.html"><span class="bi"><span lang="en">Support</span><span lang="ru">Поддержка</span></span></a><a href="press.html"><span class="bi"><span lang="en">Press</span><span lang="ru">Пресс</span></span></a></nav>
     <div class="langsw" role="group" aria-label="Language / Язык">
       <button type="button" data-set-lang="en" class="on" aria-pressed="true">EN</button>
       <button type="button" data-set-lang="ru" aria-pressed="false">RU</button>
@@ -37,10 +40,15 @@
 </header>
 
 <main id="main">
-  <div class="wrap">
-    <h1><span class="bi"><span lang="en">Terms of Use</span><span lang="ru">Условия использования</span></span></h1>
-    <p class="muted small"><span class="bi"><span lang="en">Effective date: 21 December 2026</span><span lang="ru">Дата вступления в силу: 21 декабря 2026 года</span></span></p>
-    <p class="lead"><span class="bi"><span lang="en">Short terms for this website and our games, with a pointer to Apple's standard licence for apps from the App Store.</span><span lang="ru">Короткие условия для сайта и наших игр, со ссылкой на стандартную лицензию Apple для приложений из App Store.</span></span></p>
+  <header class="page-head">
+    <div class="wrap narrow">
+      <p class="eyebrow"><span class="bi"><span lang="en">Legal</span><span lang="ru">Документы</span></span></p>
+      <h1><span class="bi"><span lang="en">Terms of Use</span><span lang="ru">Условия использования</span></span></h1>
+      <p class="meta"><span class="bi"><span lang="en">Effective date: 21 December 2026</span><span lang="ru">Дата вступления в силу: 21 декабря 2026 года</span></span></p>
+      <p class="lead" style="margin-top:20px"><span class="bi"><span lang="en">Short terms for this website and our games, with a pointer to Apple's standard licence for apps from the App Store.</span><span lang="ru">Короткие условия для сайта и наших игр, со ссылкой на стандартную лицензию Apple для приложений из App Store.</span></span></p>
+    </div>
+  </header>
+  <div class="wrap narrow legal-page">
     
     <h2><span class="bi"><span lang="en">1. These terms</span><span lang="ru">1. Эти условия</span></span></h2>
     <p><span class="bi"><span lang="en">These terms cover this website and the games we publish under the NEURON PLAY name. By using them you agree to these terms. If you do not agree, please do not use them.</span><span lang="ru">Условия распространяются на этот сайт и на игры, которые мы публикуем под именем NEURON PLAY. Пользуясь ими, вы соглашаетесь с условиями. Если не согласны — пожалуйста, не пользуйтесь.</span></span></p>
@@ -62,21 +70,22 @@
     <p><span class="bi"><span lang="en">These terms are governed by the laws of the Commonwealth of Pennsylvania, USA. This does not remove any consumer protection you have where you live.</span><span lang="ru">Условия регулируются законодательством штата Пенсильвания, США. Это не отменяет защиту прав потребителя, которая действует по месту вашего проживания.</span></span></p>
     <h2><span class="bi"><span lang="en">10. Contact</span><span lang="ru">10. Контакты</span></span></h2>
     <p><span class="bi"><span lang="en">NEURON PLAY LLC, 612 Lawler Pl, Philadelphia, PA 19116, USA. Email: Neuron.play.lab@gmail.com.</span><span lang="ru">NEURON PLAY LLC, 612 Lawler Pl, Philadelphia, PA 19116, USA. Почта: Neuron.play.lab@gmail.com.</span></span></p>
-    <p class="note" style="margin-top:26px"><span class="bi"><span lang="en">This document is published in English; the Russian text is a translation for convenience.</span><span lang="ru">Документ публикуется на английском языке; русский текст — перевод для удобства.</span></span></p>
+    <p class="note" style="margin-top:34px"><span class="bi"><span lang="en">This document is published in English; the Russian text is a translation for convenience.</span><span lang="ru">Документ публикуется на английском языке; русский текст — перевод для удобства.</span></span></p>
   </div>
 </main>
 <footer class="site-foot">
-  <div class="wrap foot-in">
-    <div>
-      <p class="foot-name">NEURON PLAY LLC</p>
-      <address class="muted small">612 Lawler Pl<br>Philadelphia, PA 19116<br>USA</address>
-    </div>
-    <nav aria-label="Footer"><a href="index.html"><span class="bi"><span lang="en">Home</span><span lang="ru">Главная</span></span></a><a href="index.html#games"><span class="bi"><span lang="en">Games</span><span lang="ru">Игры</span></span></a><a href="support.html"><span class="bi"><span lang="en">Support</span><span lang="ru">Поддержка</span></span></a><a href="privacy.html"><span class="bi"><span lang="en">Privacy Policy</span><span lang="ru">Политика конфиденциальности</span></span></a><a href="terms.html"><span class="bi"><span lang="en">Terms of Use</span><span lang="ru">Условия использования</span></span></a><a href="press.html"><span class="bi"><span lang="en">Press kit</span><span lang="ru">Пресс-кит</span></span></a></nav>
-  </div>
   <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <p class="foot-word"><span>NEURON</span><span>PLAY</span></p>
+        <p class="foot-addr">NEURON PLAY LLC<br>612 Lawler Pl, Philadelphia, PA 19116, USA<br>
+          <a class="ulink" href="mailto:Neuron.play.lab@gmail.com">Neuron.play.lab@gmail.com</a></p>
+      </div>
+      <nav class="foot-links" aria-label="Footer"><a href="index.html"><span class="bi"><span lang="en">Home</span><span lang="ru">Главная</span></span></a><a href="index.html#games"><span class="bi"><span lang="en">Games</span><span lang="ru">Игры</span></span></a><a href="index.html#studio"><span class="bi"><span lang="en">Studio</span><span lang="ru">Студия</span></span></a><a href="support.html"><span class="bi"><span lang="en">Support</span><span lang="ru">Поддержка</span></span></a><a href="privacy.html"><span class="bi"><span lang="en">Privacy Policy</span><span lang="ru">Политика конфиденциальности</span></span></a><a href="terms.html"><span class="bi"><span lang="en">Terms of Use</span><span lang="ru">Условия использования</span></span></a><a href="press.html"><span class="bi"><span lang="en">Press kit</span><span lang="ru">Пресс-кит</span></span></a></nav>
+    </div>
     <p class="foot-legal">© 2026 NEURON PLAY LLC. <span class="bi"><span lang="en">Apple, App Store and related marks are trademarks of Apple Inc. All game titles shown are in development; features and platforms may change before release.</span><span lang="ru">Apple, App Store и связанные обозначения — товарные знаки Apple Inc. Все показанные игры находятся в разработке; функции и платформы могут измениться до релиза.</span></span></p>
   </div>
 </footer>
-<script src="assets/js/site.js" defer></script>
+<script src="assets/js/site.js?v=20261221a" defer></script>
 </body>
 </html>

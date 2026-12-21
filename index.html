@@ -3,24 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title data-en="NEURON PLAY LLC — independent game studio in Philadelphia" data-ru="NEURON PLAY LLC — независимая игровая студия в Филадельфии">NEURON PLAY LLC — independent game studio in Philadelphia</title>
-<meta name="description" content="NEURON PLAY LLC is an independent game studio in Philadelphia, PA. Four games in development: Desk Reef, False Entry, Gods Beyond the Seal and Parallax · Case 07." data-en="NEURON PLAY LLC is an independent game studio in Philadelphia, PA. Four games in development: Desk Reef, False Entry, Gods Beyond the Seal and Parallax · Case 07." data-ru="NEURON PLAY LLC — независимая игровая студия в Филадельфии. Четыре игры в разработке: Desk Reef, False Entry, Gods Beyond the Seal и «Параллакс · Дело 07».">
+<title data-en="NEURON PLAY LLC — worlds that stay with you" data-ru="NEURON PLAY LLC — миры, которые остаются с тобой">NEURON PLAY LLC — worlds that stay with you</title>
+<meta name="description" content="NEURON PLAY LLC — an independent studio in Philadelphia making games for atmosphere and story. Four worlds in development, none released yet." data-en="NEURON PLAY LLC — an independent studio in Philadelphia making games for atmosphere and story. Four worlds in development, none released yet." data-ru="NEURON PLAY LLC — независимая студия из Филадельфии. Мы делаем игры ради атмосферы и сюжета. Четыре мира в разработке, ни один ещё не вышел.">
 <link rel="canonical" href="https://neuron-play.com/index.html">
+<meta name="theme-color" content="#06070a">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="NEURON PLAY LLC">
-<meta property="og:title" content="NEURON PLAY LLC — independent game studio in Philadelphia">
-<meta property="og:description" content="NEURON PLAY LLC is an independent game studio in Philadelphia, PA. Four games in development: Desk Reef, False Entry, Gods Beyond the Seal and Parallax · Case 07.">
+<meta property="og:title" content="NEURON PLAY LLC — worlds that stay with you">
+<meta property="og:description" content="NEURON PLAY LLC — an independent studio in Philadelphia making games for atmosphere and story. Four worlds in development, none released yet.">
 <meta property="og:url" content="https://neuron-play.com/index.html">
 <meta property="og:image" content="https://neuron-play.com/assets/img/og-home.jpg">
-<meta property="og:image:alt" content="NEURON PLAY LLC — independent game studio in Philadelphia">
+<meta property="og:image:alt" content="NEURON PLAY LLC — worlds that stay with you">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#0a0d0f">
+<meta name="view-transition" content="same-origin">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/css/site.css">
-<script>(function(){try{var q=new URLSearchParams(location.search).get('lang');var s=q||localStorage.getItem('np_lang');if(s==='ru'){document.documentElement.lang='ru';}}catch(e){}})();</script>
+<link rel="preload" href="assets/css/site.css?v=20261221a" as="style">
+<link rel="stylesheet" href="assets/css/site.css?v=20261221a">
+<script>document.documentElement.classList.add('js');(function(){try{var q=new URLSearchParams(location.search).get('lang');var s=q||localStorage.getItem('np_lang');if(s==='ru'){document.documentElement.lang='ru';}}catch(e){}})();</script>
 
 </head>
-<body>
+<body class="site-home">
+<div class="progress" aria-hidden="true"></div>
 <a class="skip" href="#main"><span class="bi"><span lang="en">Skip to content</span><span lang="ru">К содержанию</span></span></a>
 <header class="site-head">
   <div class="wrap head-in">
@@ -28,7 +31,7 @@
       <span class="brand-mark" aria-hidden="true">NP</span>
       <span class="brand-name">NEURON PLAY</span>
     </a>
-    <nav class="nav" aria-label="Main"><a href="index.html#games"><span class="bi"><span lang="en">Games</span><span lang="ru">Игры</span></span></a><a href="support.html"><span class="bi"><span lang="en">Support</span><span lang="ru">Поддержка</span></span></a><a href="press.html"><span class="bi"><span lang="en">Press</span><span lang="ru">Пресс</span></span></a><a href="privacy.html"><span class="bi"><span lang="en">Privacy</span><span lang="ru">Приватность</span></span></a></nav>
+    <nav class="nav" aria-label="Main"><a href="index.html#games"><span class="bi"><span lang="en">Games</span><span lang="ru">Игры</span></span></a><a href="index.html#studio"><span class="bi"><span lang="en">Studio</span><span lang="ru">Студия</span></span></a><a href="support.html"><span class="bi"><span lang="en">Support</span><span lang="ru">Поддержка</span></span></a><a href="press.html"><span class="bi"><span lang="en">Press</span><span lang="ru">Пресс</span></span></a></nav>
     <div class="langsw" role="group" aria-label="Language / Язык">
       <button type="button" data-set-lang="en" class="on" aria-pressed="true">EN</button>
       <button type="button" data-set-lang="ru" aria-pressed="false">RU</button>
@@ -37,92 +40,219 @@
 </header>
 
 <main id="main">
-  <div class="wrap">
-    <section class="home-hero">
-      <h1><span class="bi"><span lang="en">Small games, made carefully.</span><span lang="ru">Маленькие игры, сделанные аккуратно.</span></span></h1>
-      <p class="lead"><span class="bi"><span lang="en">NEURON PLAY LLC is an independent game studio in Philadelphia, Pennsylvania. Four games are in development right now: a desktop aquarium, a corporate-espionage thriller, a mythic action RPG and a space detective. None of them is released yet.</span><span lang="ru">NEURON PLAY LLC — независимая игровая студия из Филадельфии, штат Пенсильвания. Сейчас в разработке четыре игры: аквариум на рабочем столе, стелс-триллер о корпоративном шпионаже, мифическая Action RPG и космический детектив. Ни одна из них ещё не вышла.</span></span></p>
-    </section>
+  <section class="hero hero--a hero--home">
+    <div class="hero-media">
+      <picture>
+        <source media="(max-width:720px)" srcset="assets/img/hero-gods-mobile.webp">
+        <img src="assets/img/hero-gods.webp" alt="A traveller with a staff on the road to a mountain temple at dusk — Gods Beyond the Seal" data-alt-en="A traveller with a staff on the road to a mountain temple at dusk — Gods Beyond the Seal" data-alt-ru="Путник с посохом на дороге к горному храму в сумерках — Gods Beyond the Seal" class="" loading="eager" decoding="async" fetchpriority="high">
+      </picture>
+    </div>
+    <div class="hero-in wrap">
+      <p class="eyebrow" data-in><span><span class="bi"><span lang="en">Independent game studio · Philadelphia</span><span lang="ru">Независимая игровая студия · Филадельфия</span></span></span></p>
+      <h1 data-in><span class="bi"><span lang="en">Worlds that <em>stay</em><br>with you.</span><span lang="ru">Миры, которые<br>остаются <em>с тобой</em>.</span></span></h1>
+      <p class="hero-sub" data-in><span class="bi"><span lang="en">We make games for their atmosphere and their story — the kind you keep thinking about after the credits.</span><span lang="ru">Мы делаем игры ради атмосферы и сюжета — такие, о которых думаешь ещё долго после титров.</span></span></p>
+      <a class="scroll-cue" href="#why" data-in><i aria-hidden="true"></i><span><span class="bi"><span lang="en">Scroll</span><span lang="ru">Вниз</span></span></span></a>
+    </div>
+  </section>
 
-    <section id="games">
-      <h2><span class="bi"><span lang="en">In development</span><span lang="ru">В разработке</span></span></h2>
-      <p class="muted"><span class="bi"><span lang="en">Four projects, all at different stages. Screenshots show development builds.</span><span lang="ru">Четыре проекта на разных стадиях. Кадры показывают версии в разработке.</span></span></p>
-      <div class="cards">
-      <a class="card" href="games/desk-reef.html">
-        <img src="assets/img/desk-reef-cover.webp" alt="Desk Reef — key art" data-alt-en="Desk Reef — key art" data-alt-ru="Desk Reef — обложка" class="" loading="lazy" decoding="async">
-        <div class="card-body">
-          <span class="status"><span class="bi"><span lang="en">In development</span><span lang="ru">В разработке</span></span></span>
-          <h3>Desk Reef</h3>
-          <p class="tag" style="margin:0"><span class="bi"><span lang="en">A living aquarium on your desktop</span><span lang="ru">Живой аквариум на рабочем столе</span></span></p>
-          <p class="muted small" style="margin:0"><span class="bi"><span lang="en">Put a small aquarium along the edge of your screen. Feed the fish, name your favourites and let the fry grow while you work.</span><span lang="ru">Поселите рыбок у края экрана. Кормите их с руки и наблюдайте, как подрастают мальки, пока вы работаете.</span></span></p>
-          <span class="go"><span class="bi"><span lang="en">About the game →</span><span lang="ru">О игре →</span></span></span>
+  <section class="section manifesto" id="why">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <p class="eyebrow" data-reveal><span class="bi"><span lang="en">Why we make games</span><span lang="ru">Зачем мы делаем игры</span></span></p>
+          <p class="statement" data-reveal data-delay="1"><span class="bi"><span lang="en">For us this is a step toward our dream: to make games people love for their atmosphere and story — games that bring joy, and then stay with you long after the last scene.</span><span lang="ru">Для нас это шаг к нашей мечте — делать игры, которые понравятся за атмосферу и сюжет, игры, которые радуют и остаются с вами после титров.</span></span></p>
         </div>
-      </a>
-      <a class="card" href="games/false-entry.html">
-        <img src="assets/img/false-entry-cover.webp" alt="False Entry — key art" data-alt-en="False Entry — key art" data-alt-ru="False Entry — обложка" class="" loading="lazy" decoding="async">
-        <div class="card-body">
-          <span class="status"><span class="bi"><span lang="en">In development</span><span lang="ru">В разработке</span></span></span>
-          <h3>False Entry</h3>
-          <p class="tag" style="margin:0"><span class="bi"><span lang="en">Corporate espionage stealth game</span><span lang="ru">Стелс-игра о корпоративном шпионаже</span></span></p>
-          <p class="muted small" style="margin:0"><span class="bi"><span lang="en">Helios is expecting an internal auditor. Your real assignment is to copy Argus without getting caught.</span><span lang="ru">В «Гелиосе» вас ждут с внутренней проверкой. Ваша настоящая задача — скопировать «Аргус» и не попасться охране.</span></span></p>
-          <span class="go"><span class="bi"><span lang="en">About the game →</span><span lang="ru">О игре →</span></span></span>
+        <div class="aside">
+          <p data-reveal data-delay="2"><span class="bi"><span lang="en">Four worlds are in development right now. None of them is released yet: we are building them slowly, one atmosphere at a time.</span><span lang="ru">Сейчас в разработке четыре мира. Ни один ещё не вышел: мы собираем их не спеша, атмосфера за атмосферой.</span></span></p>
+          <p data-reveal data-delay="3"><span class="bi"><span lang="en">A studio, a road and a story. The rest is patience.</span><span lang="ru">Студия, дорога и история. Остальное — терпение.</span></span></p>
         </div>
-      </a>
-      <a class="card" href="games/gods-beyond-the-seal.html">
-        <img src="assets/img/gods-cover.webp" alt="Gods Beyond the Seal — key art" data-alt-en="Gods Beyond the Seal — key art" data-alt-ru="Gods Beyond the Seal — обложка" class="" loading="lazy" decoding="async">
-        <div class="card-body">
-          <span class="status"><span class="bi"><span lang="en">In development</span><span lang="ru">В разработке</span></span></span>
-          <h3>Gods Beyond the Seal</h3>
-          <p class="tag" style="margin:0"><span class="bi"><span lang="en">Single-player action RPG</span><span lang="ru">Одиночная Action RPG</span></span></p>
-          <p class="muted small" style="margin:0"><span class="bi"><span lang="en">The gods have vanished. A Titan Warrior and a Shard Mage follow their trail from the sanctuary on Olympus to the gates of Babylon.</span><span lang="ru">Боги исчезли. Воин Титана и Маг осколков отправляются на поиски их следов от святилища на Олимпе до врат Вавилона.</span></span></p>
-          <span class="go"><span class="bi"><span lang="en">About the game →</span><span lang="ru">О игре →</span></span></span>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true"><div class="marquee-track"><span>Atmosphere</span><span>Story</span><span>Four worlds in development</span><span>Philadelphia</span><span>NEURON PLAY</span><span>Atmosphere</span><span>Story</span><span>Four worlds in development</span><span>Philadelphia</span><span>NEURON PLAY</span></div></div>
+
+  <section class="creed">
+    <div class="in wrap">
+      <p class="eyebrow" data-reveal><span class="bi"><span lang="en">What we are after</span><span lang="ru">К чему мы стремимся</span></span></p>
+      <h2 data-reveal data-delay="1"><span class="bi"><span lang="en">A good game does not end when the credits roll.</span><span lang="ru">Хорошая игра не заканчивается на титрах.</span></span></h2>
+      <p data-reveal data-delay="2"><span class="bi"><span lang="en">It leaves a place behind: a shore at dusk, a corridor you should not have walked down, a road to a temple that no longer answers. That feeling is the whole point of what we build.</span><span lang="ru">Она оставляет после себя место: берег на закате, коридор, по которому не стоило идти, дорогу к храму, который больше не отвечает. Ради этого чувства мы и делаем игры.</span></span></p>
+    </div>
+  </section>
+
+  <section class="section" id="games">
+    <div class="wrap">
+      <p class="eyebrow" data-reveal><span class="bi"><span lang="en">In development</span><span lang="ru">В разработке</span></span></p>
+      <h2 data-reveal data-delay="1" style="max-width:14ch"><span class="bi"><span lang="en">Four worlds.</span><span lang="ru">Четыре мира.</span></span></h2>
+      <p class="muted" data-reveal data-delay="2" style="max-width:52ch"><span class="bi"><span lang="en">Each one is a different feeling. Open a panel to see where it lives right now.</span><span lang="ru">У каждого — своё чувство. Раскройте панель, чтобы увидеть, на какой стадии он сейчас.</span></span></p>
+    </div>
+    <div class="panels panels-full">
+    <section class="panel" id="desk-reef">
+      <div class="panel-media"><img src="assets/img/desk-reef-4-reef.webp" alt="Desk Reef — A living aquarium on your desktop" data-alt-en="Desk Reef — A living aquarium on your desktop" data-alt-ru="Desk Reef — Живой аквариум на рабочем столе" class="" loading="lazy" decoding="async"></div>
+      <div class="panel-in">
+        <div>
+          <span class="panel-no">01</span>
+          <h3><a href="games/desk-reef.html">Desk Reef</a></h3>
+          <p class="panel-line"><span class="bi"><span lang="en">A quiet window underwater, for the hours when the day is loud.</span><span lang="ru">Тихое окно под водой — для часов, когда день слишком громкий.</span></span></p>
+          <p class="panel-meta"><span class="bi"><span lang="en">In development</span><span lang="ru">В разработке</span></span></p>
         </div>
-      </a>
-      <a class="card" href="games/parallax-case-07.html">
-        <img src="assets/img/parallax-cover.webp" alt="Parallax · Case 07 — key art" data-alt-en="Parallax · Case 07 — key art" data-alt-ru="Parallax · Case 07 — обложка" class="" loading="lazy" decoding="async">
-        <div class="card-body">
-          <span class="status"><span class="bi"><span lang="en">In development</span><span lang="ru">В разработке</span></span></span>
-          <h3>Parallax · Case 07</h3>
-          <p class="tag" style="margin:0"><span class="bi"><span lang="en">First-person space detective</span><span lang="ru">Космический детектив от первого лица</span></span></p>
-          <p class="muted small" style="margin:0"><span class="bi"><span lang="en">Set course for the missing Meridian, search her bridge and find out why the transmitter keeps calling Ada Kern.</span><span lang="ru">Возьмите курс на пропавший «Меридиан», осмотрите его рубку и выясните, почему передатчик вызывает Аду Керн.</span></span></p>
-          <span class="go"><span class="bi"><span lang="en">About the game →</span><span lang="ru">О игре →</span></span></span>
+        <div class="panel-act">
+          <button class="panel-btn" type="button" data-panel-toggle aria-expanded="false" aria-controls="tray-desk-reef">
+            <span><span class="bi"><span lang="en">Look inside</span><span lang="ru">Заглянуть</span></span></span><i aria-hidden="true">+</i>
+          </button>
         </div>
-      </a>
+      </div>
+      <div class="panel-tray" id="tray-desk-reef">
+        <div class="tray-grid">
+          <div class="tray-shots">
+            <img src="assets/img/t-desk-reef-1.webp" alt="Desk Reef — frame" data-alt-en="Desk Reef — frame" data-alt-ru="Desk Reef — кадр" class="" loading="lazy" decoding="async">
+            <img src="assets/img/t-desk-reef-2.webp" alt="Desk Reef — frame" data-alt-en="Desk Reef — frame" data-alt-ru="Desk Reef — кадр" class="" loading="lazy" decoding="async">
+          </div>
+          <div class="tray-info">
+            <span class="st"><span class="bi"><span lang="en">In development</span><span lang="ru">В разработке</span></span></span>
+            <p class="plat"><span class="bi"><span lang="en">A living aquarium on your desktop</span><span lang="ru">Живой аквариум на рабочем столе</span></span><br><span class="bi"><span lang="en">Windows, macOS</span><span lang="ru">Windows, macOS</span></span></p>
+            <a class="tray-cta" href="games/desk-reef.html"><span class="bi"><span lang="en">Enter this world</span><span lang="ru">Войти в этот мир</span></span><i aria-hidden="true">→</i></a>
+          </div>
+        </div>
       </div>
     </section>
-
-    <section id="studio">
-      <h2><span class="bi"><span lang="en">The studio</span><span lang="ru">Студия</span></span></h2>
-      <p><span class="bi"><span lang="en">We build games that fit around a working day rather than interrupting it. That is why the first of them lives in a strip at the edge of the desktop, and why all of them are meant to be picked up in a free minute.</span><span lang="ru">Мы делаем игры, которые вписываются в рабочий день, а не отрывают от него. Поэтому первая из них живёт полоской у края рабочего стола, а все остальные рассчитаны на свободную минуту.</span></span></p>
-      <p><span class="bi"><span lang="en">Every project on this site is in development. Platforms, features and release plans may still change; nothing has a release date yet.</span><span lang="ru">Все проекты на сайте находятся в разработке. Платформы, функции и планы релиза могут измениться; дат релиза пока нет.</span></span></p>
-      <dl class="kv">
-        <dt><span class="bi"><span lang="en">Legal name</span><span lang="ru">Юридическое название</span></span></dt><dd>NEURON PLAY LLC</dd>
-        <dt><span class="bi"><span lang="en">Address</span><span lang="ru">Адрес</span></span></dt><dd>612 Lawler Pl, Philadelphia, PA 19116, USA</dd>
-        <dt><span class="bi"><span lang="en">What we do</span><span lang="ru">Чем занимаемся</span></span></dt><dd><span class="bi"><span lang="en">Independent game development</span><span lang="ru">Разработка игр</span></span></dd>
-      </dl>
+    <section class="panel" id="false-entry">
+      <div class="panel-media"><img src="assets/img/false-entry-panel.webp" alt="False Entry — Corporate espionage stealth game" data-alt-en="False Entry — Corporate espionage stealth game" data-alt-ru="False Entry — Стелс-игра о корпоративном шпионаже" class="" loading="lazy" decoding="async"></div>
+      <div class="panel-in">
+        <div>
+          <span class="panel-no">02</span>
+          <h3><a href="games/false-entry.html">False Entry</a></h3>
+          <p class="panel-line"><span class="bi"><span lang="en">The particular calm of walking through a building where you do not belong.</span><span lang="ru">Особое спокойствие: идти по зданию, где тебе не место.</span></span></p>
+          <p class="panel-meta"><span class="bi"><span lang="en">In development</span><span lang="ru">В разработке</span></span></p>
+        </div>
+        <div class="panel-act">
+          <button class="panel-btn" type="button" data-panel-toggle aria-expanded="false" aria-controls="tray-false-entry">
+            <span><span class="bi"><span lang="en">Look inside</span><span lang="ru">Заглянуть</span></span></span><i aria-hidden="true">+</i>
+          </button>
+        </div>
+      </div>
+      <div class="panel-tray" id="tray-false-entry">
+        <div class="tray-grid">
+          <div class="tray-shots">
+            <img src="assets/img/t-false-entry-1.webp" alt="False Entry — frame" data-alt-en="False Entry — frame" data-alt-ru="False Entry — кадр" class="" loading="lazy" decoding="async">
+            <img src="assets/img/t-false-entry-2.webp" alt="False Entry — frame" data-alt-en="False Entry — frame" data-alt-ru="False Entry — кадр" class="" loading="lazy" decoding="async">
+          </div>
+          <div class="tray-info">
+            <span class="st"><span class="bi"><span lang="en">In development</span><span lang="ru">В разработке</span></span></span>
+            <p class="plat"><span class="bi"><span lang="en">Corporate espionage stealth game</span><span lang="ru">Стелс-игра о корпоративном шпионаже</span></span><br><span class="bi"><span lang="en">Platforms to be announced</span><span lang="ru">Платформы будут объявлены</span></span></p>
+            <a class="tray-cta" href="games/false-entry.html"><span class="bi"><span lang="en">Enter this world</span><span lang="ru">Войти в этот мир</span></span><i aria-hidden="true">→</i></a>
+          </div>
+        </div>
+      </div>
     </section>
+    <section class="panel" id="gods-beyond-the-seal">
+      <div class="panel-media"><img src="assets/img/gods-2-rift.webp" alt="Gods Beyond the Seal — Single-player action RPG" data-alt-en="Gods Beyond the Seal — Single-player action RPG" data-alt-ru="Gods Beyond the Seal — Одиночная Action RPG" class="" loading="lazy" decoding="async"></div>
+      <div class="panel-in">
+        <div>
+          <span class="panel-no">03</span>
+          <h3><a href="games/gods-beyond-the-seal.html">Gods Beyond the Seal</a></h3>
+          <p class="panel-line"><span class="bi"><span lang="en">A road to a temple whose gods have stopped answering.</span><span lang="ru">Дорога к храму, чьи боги перестали отвечать.</span></span></p>
+          <p class="panel-meta"><span class="bi"><span lang="en">In development</span><span lang="ru">В разработке</span></span></p>
+        </div>
+        <div class="panel-act">
+          <button class="panel-btn" type="button" data-panel-toggle aria-expanded="false" aria-controls="tray-gods-beyond-the-seal">
+            <span><span class="bi"><span lang="en">Look inside</span><span lang="ru">Заглянуть</span></span></span><i aria-hidden="true">+</i>
+          </button>
+        </div>
+      </div>
+      <div class="panel-tray" id="tray-gods-beyond-the-seal">
+        <div class="tray-grid">
+          <div class="tray-shots">
+            <img src="assets/img/t-gods-1.webp" alt="Gods Beyond the Seal — frame" data-alt-en="Gods Beyond the Seal — frame" data-alt-ru="Gods Beyond the Seal — кадр" class="" loading="lazy" decoding="async">
+            <img src="assets/img/t-gods-2.webp" alt="Gods Beyond the Seal — frame" data-alt-en="Gods Beyond the Seal — frame" data-alt-ru="Gods Beyond the Seal — кадр" class="" loading="lazy" decoding="async">
+          </div>
+          <div class="tray-info">
+            <span class="st"><span class="bi"><span lang="en">In development</span><span lang="ru">В разработке</span></span></span>
+            <p class="plat"><span class="bi"><span lang="en">Single-player action RPG</span><span lang="ru">Одиночная Action RPG</span></span><br><span class="bi"><span lang="en">Platforms to be announced</span><span lang="ru">Платформы будут объявлены</span></span></p>
+            <a class="tray-cta" href="games/gods-beyond-the-seal.html"><span class="bi"><span lang="en">Enter this world</span><span lang="ru">Войти в этот мир</span></span><i aria-hidden="true">→</i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="panel" id="parallax-case-07">
+      <div class="panel-media"><img src="assets/img/parallax-7-engines.webp" alt="Parallax · Case 07 — First-person space detective" data-alt-en="Parallax · Case 07 — First-person space detective" data-alt-ru="Parallax · Case 07 — Космический детектив от первого лица" class="" loading="lazy" decoding="async"></div>
+      <div class="panel-in">
+        <div>
+          <span class="panel-no">04</span>
+          <h3><a href="games/parallax-case-07.html">Parallax · Case 07</a></h3>
+          <p class="panel-line"><span class="bi"><span lang="en">Eleven minutes of silence in deep space, and a ship that keeps calling.</span><span lang="ru">Одиннадцать минут тишины в глубоком космосе — и корабль, который продолжает звать.</span></span></p>
+          <p class="panel-meta"><span class="bi"><span lang="en">In development</span><span lang="ru">В разработке</span></span></p>
+        </div>
+        <div class="panel-act">
+          <button class="panel-btn" type="button" data-panel-toggle aria-expanded="false" aria-controls="tray-parallax-case-07">
+            <span><span class="bi"><span lang="en">Look inside</span><span lang="ru">Заглянуть</span></span></span><i aria-hidden="true">+</i>
+          </button>
+        </div>
+      </div>
+      <div class="panel-tray" id="tray-parallax-case-07">
+        <div class="tray-grid">
+          <div class="tray-shots">
+            <img src="assets/img/t-parallax-1.webp" alt="Parallax · Case 07 — frame" data-alt-en="Parallax · Case 07 — frame" data-alt-ru="Parallax · Case 07 — кадр" class="" loading="lazy" decoding="async">
+            <img src="assets/img/t-parallax-2.webp" alt="Parallax · Case 07 — frame" data-alt-en="Parallax · Case 07 — frame" data-alt-ru="Parallax · Case 07 — кадр" class="" loading="lazy" decoding="async">
+          </div>
+          <div class="tray-info">
+            <span class="st"><span class="bi"><span lang="en">In development</span><span lang="ru">В разработке</span></span></span>
+            <p class="plat"><span class="bi"><span lang="en">First-person space detective</span><span lang="ru">Космический детектив от первого лица</span></span><br><span class="bi"><span lang="en">PC browser · Chrome and Edge with WebGL 2</span><span lang="ru">Браузер на ПК · Chrome и Edge с WebGL 2</span></span></p>
+            <a class="tray-cta" href="games/parallax-case-07.html"><span class="bi"><span lang="en">Enter this world</span><span lang="ru">Войти в этот мир</span></span><i aria-hidden="true">→</i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+    </div>
+  </section>
 
-    <section id="contact">
-      <h2><span class="bi"><span lang="en">Contact</span><span lang="ru">Связаться</span></span></h2>
-      <div class="cta">
-        <a class="btn" href="support.html"><span class="bi"><span lang="en">Support and FAQ</span><span lang="ru">Поддержка и FAQ</span></span></a>
+  <section class="section" id="studio">
+    <div class="wrap">
+      <div class="split">
+        <div>
+          <p class="eyebrow" data-reveal><span class="bi"><span lang="en">The studio</span><span lang="ru">Студия</span></span></p>
+          <h2 data-reveal data-delay="1" style="max-width:16ch"><span class="bi"><span lang="en">A small team, and no shortcuts.</span><span lang="ru">Маленькая команда и никаких обходных путей.</span></span></h2>
+          <p data-reveal data-delay="2"><span class="bi"><span lang="en">NEURON PLAY LLC is an independent studio in Philadelphia, Pennsylvania. We build our own worlds, write our own stories and give each one the time it needs: a game is finished when it feels right, not when a calendar says so.</span><span lang="ru">NEURON PLAY LLC — независимая студия из Филадельфии, штат Пенсильвания. Мы сами строим свои миры, сами пишем свои истории и даём каждой столько времени, сколько нужно: игра готова тогда, когда она ощущается готовой, а не когда так решил календарь.</span></span></p>
+          <p class="muted" data-reveal data-delay="3"><span class="bi"><span lang="en">Everything on this site is in development. Platforms and features may still change; nothing has a release date yet.</span><span lang="ru">Всё на этом сайте находится в разработке. Платформы и функции могут измениться; ни у одной игры пока нет даты релиза.</span></span></p>
+        </div>
+        <div class="aside" data-reveal data-delay="2">
+          <dl class="facts">
+            <div class="row"><dt><span class="bi"><span lang="en">Legal name</span><span lang="ru">Юридическое название</span></span></dt><dd>NEURON PLAY LLC</dd></div>
+            <div class="row"><dt><span class="bi"><span lang="en">Address</span><span lang="ru">Адрес</span></span></dt><dd>612 Lawler Pl<br>Philadelphia, PA 19116, USA</dd></div>
+            <div class="row"><dt><span class="bi"><span lang="en">What we do</span><span lang="ru">Чем занимаемся</span></span></dt><dd><span class="bi"><span lang="en">Independent game development</span><span lang="ru">Разработка игр</span></span></dd></div>
+            <div class="row"><dt><span class="bi"><span lang="en">Contact</span><span lang="ru">Почта</span></span></dt><dd><a class="ulink" href="mailto:Neuron.play.lab@gmail.com">Neuron.play.lab@gmail.com</a></dd></div>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-band bleed">
+    <div class="bleed-media"><img src="assets/img/bleed-wide.webp" alt="The ruined city and its temple under a storm — Gods Beyond the Seal" data-alt-en="The ruined city and its temple under a storm — Gods Beyond the Seal" data-alt-ru="Разрушенный город и его храм под грозовым небом — Gods Beyond the Seal" class="" loading="lazy" decoding="async"></div>
+    <div class="cta-in wrap">
+      <h2 data-reveal><span class="bi"><span lang="en">The road is long. Walk it with us.</span><span lang="ru">Дорога длинная. Пройдём её вместе.</span></span></h2>
+      <p data-reveal data-delay="1"><span class="bi"><span lang="en">We show what is actually finished, not what is promised. If you want to see a world before anyone else — or write about one — start here.</span><span lang="ru">Мы показываем то, что действительно готово, а не то, что обещано. Если хотите увидеть мир раньше остальных — или написать о нём — начните отсюда.</span></span></p>
+      <div class="cta-row" data-reveal data-delay="2">
+        <a class="btn" href="support.html"><span class="bi"><span lang="en">Support and FAQ</span><span lang="ru">Поддержка и FAQ</span></span><i aria-hidden="true">→</i></a>
         <a class="btn ghost" href="press.html"><span class="bi"><span lang="en">Press kit</span><span lang="ru">Пресс-кит</span></span></a>
-        <a class="btn ghost" href="privacy.html"><span class="bi"><span lang="en">Privacy Policy</span><span lang="ru">Политика конфиденциальности</span></span></a>
+        <a class="btn ghost" href="mailto:Neuron.play.lab@gmail.com"><span class="bi"><span lang="en">Write to us</span><span lang="ru">Написать нам</span></span></a>
       </div>
-    </section>
-  </div>
+    </div>
+  </section>
 </main>
 <footer class="site-foot">
-  <div class="wrap foot-in">
-    <div>
-      <p class="foot-name">NEURON PLAY LLC</p>
-      <address class="muted small">612 Lawler Pl<br>Philadelphia, PA 19116<br>USA</address>
-    </div>
-    <nav aria-label="Footer"><a href="index.html"><span class="bi"><span lang="en">Home</span><span lang="ru">Главная</span></span></a><a href="index.html#games"><span class="bi"><span lang="en">Games</span><span lang="ru">Игры</span></span></a><a href="support.html"><span class="bi"><span lang="en">Support</span><span lang="ru">Поддержка</span></span></a><a href="privacy.html"><span class="bi"><span lang="en">Privacy Policy</span><span lang="ru">Политика конфиденциальности</span></span></a><a href="terms.html"><span class="bi"><span lang="en">Terms of Use</span><span lang="ru">Условия использования</span></span></a><a href="press.html"><span class="bi"><span lang="en">Press kit</span><span lang="ru">Пресс-кит</span></span></a></nav>
-  </div>
   <div class="wrap">
+    <div class="foot-top">
+      <div>
+        <p class="foot-word"><span>NEURON</span><span>PLAY</span></p>
+        <p class="foot-addr">NEURON PLAY LLC<br>612 Lawler Pl, Philadelphia, PA 19116, USA<br>
+          <a class="ulink" href="mailto:Neuron.play.lab@gmail.com">Neuron.play.lab@gmail.com</a></p>
+      </div>
+      <nav class="foot-links" aria-label="Footer"><a href="index.html"><span class="bi"><span lang="en">Home</span><span lang="ru">Главная</span></span></a><a href="index.html#games"><span class="bi"><span lang="en">Games</span><span lang="ru">Игры</span></span></a><a href="index.html#studio"><span class="bi"><span lang="en">Studio</span><span lang="ru">Студия</span></span></a><a href="support.html"><span class="bi"><span lang="en">Support</span><span lang="ru">Поддержка</span></span></a><a href="privacy.html"><span class="bi"><span lang="en">Privacy Policy</span><span lang="ru">Политика конфиденциальности</span></span></a><a href="terms.html"><span class="bi"><span lang="en">Terms of Use</span><span lang="ru">Условия использования</span></span></a><a href="press.html"><span class="bi"><span lang="en">Press kit</span><span lang="ru">Пресс-кит</span></span></a></nav>
+    </div>
     <p class="foot-legal">© 2026 NEURON PLAY LLC. <span class="bi"><span lang="en">Apple, App Store and related marks are trademarks of Apple Inc. All game titles shown are in development; features and platforms may change before release.</span><span lang="ru">Apple, App Store и связанные обозначения — товарные знаки Apple Inc. Все показанные игры находятся в разработке; функции и платформы могут измениться до релиза.</span></span></p>
   </div>
 </footer>
-<script src="assets/js/site.js" defer></script>
+<script src="assets/js/site.js?v=20261221a" defer></script>
 </body>
 </html>
